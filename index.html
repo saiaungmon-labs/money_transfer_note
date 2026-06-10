@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Money Transfer Note — 海外送金の記録・管理アプリ</title>
+  <meta name="description" content="日本から海外への送金をかんたん記録。ミャンマー・ベトナム・タイ・インドネシア・フィリピン・ネパール対応。為替レートや手数料も一括管理。">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif; background: #f5f7fa; color: #1c1c1e; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(160deg, #1a73e8 0%, #0d47a1 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 24px 60px;
+    }
+    .hero .app-icon {
+      width: 100px;
+      height: 100px;
+      border-radius: 22px;
+      background: rgba(255,255,255,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 48px;
+    }
+    .hero h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+    .hero .tagline { font-size: 1.1rem; opacity: 0.9; margin-bottom: 32px; line-height: 1.6; }
+    .badge {
+      display: inline-block;
+      background: #000;
+      color: #fff;
+      border-radius: 12px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .badge:hover { opacity: 0.8; }
+
+    /* Countries */
+    .countries {
+      background: #fff;
+      padding: 40px 24px;
+      text-align: center;
+      border-bottom: 1px solid #e8eaed;
+    }
+    .countries p { font-size: 0.9rem; color: #5f6368; margin-bottom: 16px; }
+    .flags { font-size: 2rem; letter-spacing: 8px; }
+
+    /* Features */
+    .features {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 24px;
+    }
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 40px;
+      color: #1a73e8;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .feature-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    .feature-card .icon { font-size: 2rem; margin-bottom: 12px; }
+    .feature-card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { font-size: 0.9rem; color: #5f6368; line-height: 1.6; }
+
+    /* Privacy */
+    .privacy-banner {
+      background: #e8f5e9;
+      border-left: 4px solid #43a047;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+      max-width: 720px;
+      margin: 0 auto 56px;
+    }
+    .privacy-banner p { font-size: 0.95rem; color: #2e7d32; line-height: 1.6; }
+    .privacy-banner strong { display: block; margin-bottom: 4px; font-size: 1rem; }
+
+    /* Languages */
+    .languages {
+      background: #fff;
+      padding: 40px 24px;
+      text-align: center;
+    }
+    .lang-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .lang-chip {
+      background: #e8f0fe;
+      color: #1a73e8;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      background: #1c1c1e;
+      color: #8e8e93;
+      text-align: center;
+      padding: 40px 24px;
+      font-size: 0.85rem;
+      line-height: 2;
+    }
+    footer a { color: #a8c4ff; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 1.6rem; }
+      .feature-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="app-icon">💸</div>
+    <h1>Money Transfer Note</h1>
+    <p class="tagline">
+      日本からの海外送金を、かんたん記録・管理。<br>
+      大切な家族への仕送りを、ひとつのアプリで。
+    </p>
+    <a href="#" class="badge">App Store でダウンロード</a>
+  </section>
+
+  <!-- Countries -->
+  <div class="countries">
+    <p>対応国</p>
+    <div class="flags">🇲🇲 🇻🇳 🇹🇭 🇮🇩 🇵🇭 🇳🇵</div>
+    <p style="margin-top:12px; font-size:0.85rem;">ミャンマー・ベトナム・タイ・インドネシア・フィリピン・ネパール</p>
+  </div>
+
+  <!-- Features -->
+  <section class="features">
+    <h2 class="section-title">主な機能</h2>
+    <div class="feature-grid">
+
+      <div class="feature-card">
+        <div class="icon">📒</div>
+        <h3>送金記録の管理</h3>
+        <p>送金日・金額・為替レート・受取人名・利用サービスをかんたん入力。領収書の写真も保存できます。</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">📊</div>
+        <h3>統計・分析</h3>
+        <p>今月・今年・累計の送金合計を一覧表示。月別グラフでお金の流れを一目で把握できます。</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">📤</div>
+        <h3>CSVとPDFで書き出し</h3>
+        <p>履歴を CSV または PDF 形式でエクスポート。家族への報告や家計管理にも便利です。</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">🔔</div>
+        <h3>リマインダー</h3>
+        <p>送金記録を忘れないよう、最大3つの日時指定リマインダーを設定できます。</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">🎨</div>
+        <h3>カスタマイズ</h3>
+        <p>8種類のアプリアイコン・5種類の背景・5色のテーマカラーから自分好みにカスタマイズ。ダークモード対応。</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">🔍</div>
+        <h3>検索・フィルター</h3>
+        <p>過去の記録をすばやく検索。サービス別・期間別でフィルタリングして確認できます。</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <div style="padding: 0 24px; max-width: 720px; margin: 0 auto;">
+    <div class="privacy-banner">
+      <p>
+        <strong>🔒 プライバシー重視の設計</strong>
+        入力したデータはすべてお使いのデバイス内にのみ保存されます。外部サーバーへの送信や第三者との共有は一切行いません。
+      </p>
+    </div>
+  </div>
+
+  <!-- Languages -->
+  <section class="languages">
+    <h2 class="section-title" style="color:#1c1c1e;">🌏 8言語対応</h2>
+    <div class="lang-list">
+      <span class="lang-chip">日本語</span>
+      <span class="lang-chip">English</span>
+      <span class="lang-chip">မြန်မာဘာသာ</span>
+      <span class="lang-chip">Tiếng Việt</span>
+      <span class="lang-chip">ภาษาไทย</span>
+      <span class="lang-chip">Bahasa Indonesia</span>
+      <span class="lang-chip">Filipino</span>
+      <span class="lang-chip">नेपाली</span>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Sai Aung Mon. All rights reserved.</p>
+    <p>
+      <a href="./support.html">サポート</a>　|
+      <a href="./privacy.html">プライバシーポリシー</a>
+    </p>
+  </footer>
+
+</body>
+</html>
